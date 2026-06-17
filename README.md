@@ -354,5 +354,3 @@ Follow these steps in order during your evaluation session:
 | **Logging** | Add structured logging with `morgan` or `winston` |
 | **Testing Suite** | Write automated tests with `jest` + `supertest` |
 | **Docker Support** | Containerize the app with a `Dockerfile` and `docker-compose.yml` |
-#   D e c o d e l a b - I n t e r n s h i p - p r o j e c t 2  
- 
